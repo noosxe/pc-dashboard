@@ -15,7 +15,7 @@ kotlinxSerialization = "1.13.0"
 composeBom = "2026.12.00"
 kotlinxCoroutines = "1.11.0"
 turbine = "1.2.1"
-coil = "3.6.3"
+coil = "3.7.0"
 composeIcons = "2.1.0"
 datastore = "1.3.0"
 
